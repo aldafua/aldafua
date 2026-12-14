@@ -25,6 +25,7 @@ Mahasiswa Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 | 11 | Manajemen State dengan GetX | [Modul 11](https://github.com/aldafua/mobile_praktikum/tree/main/Modul-11/tasbih_getx) | [Laporan Modul 11](https://github.com/aldafua/mobile_praktikum/blob/main/Laporan/Laporan%20Modul%2011.pdf) |
 | 12 | Akses Lokasi dengan GPS di Flutter | [Modul 12](https://github.com/aldafua/mobile_praktikum/tree/main/Modul-12) | [Laporan Modul 12](https://github.com/aldafua/mobile_praktikum/blob/main/Laporan/Laporan%20Modul%2012.pdf) |
 | UTS | Proyek Ujian Tengah Semester — Jelajah Nusantara | [UTS](https://github.com/aldafua/mobile_praktikum/tree/main/UTS-JelajahNusantara) | [Laporan UTS](https://github.com/aldafua/mobile_praktikum/blob/main/Laporan/Laporan%20UTS.pdf) |
+| UAS | Proyek Ujian Akhir Semester — Jelajah Nusantara | [UAS](https://github.com/aldafua/mobile_praktikum/tree/main/UAS-JelajahNusantara) | [Laporan UAS](https://github.com/aldafua/mobile_praktikum/blob/main/Laporan/Laporan%20UTS.pdf) |
 
 ---
 
